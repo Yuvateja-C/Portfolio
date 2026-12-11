@@ -35,7 +35,7 @@ export function IntroSection() {
           </a>
           <a
             href={resumePdf.url}
-            download="C_Yuva_Teja_Resume.pdf"
+            download="C Yuva Teja - Generative AI Engineer Resume.pdf"
             className="cta cta-ghost inline-flex items-center gap-2"
           >
             <Download className="size-4" aria-hidden="true" />
