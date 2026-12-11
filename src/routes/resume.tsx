@@ -35,8 +35,8 @@ function ResumePage() {
           </Link>
           <a
             href={resumePdf.url}
-            download="C_Yuva_Teja_Resume.pdf"
-            className="inline-flex items-center gap-2 rounded-md border border-line px-4 py-2 text-small font-semibold text-ink transition-colors hover:bg-paper-deep"
+            download="C Yuva Teja - Generative AI Engineer Resume.pdf"
+            className="inline-flex items-center gap-2 border border-line-strong px-4 py-2 font-display text-sm font-semibold text-ink transition-colors hover:bg-paper-deep"
           >
             <Download className="size-4" aria-hidden="true" />
             Download resume (PDF)
