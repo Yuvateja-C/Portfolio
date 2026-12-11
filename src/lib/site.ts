@@ -3,14 +3,14 @@ export const PROFILE = {
   shortName: "C Yuva Teja",
   identity: "GENERATIVE AI ENGINEER",
   location: "Chittoor",
-  email: "yuvatejac123@gmail.com",
+  email: "cherukuriyuvateja@gmail.com",
   github: "https://github.com/Yuvateja-C",
   githubHandle: "Yuvateja-C",
   linkedin: "https://www.linkedin.com/in/c-yuva-teja-888621325",
   headline: "I engineer Generative AI systems that retrieve, reason, and decide.",
   availability: "Open to internships, collaborations, and Generative AI roles.",
   now: "Building production-oriented RAG systems, local LLM products, and APIs that hold up outside a demo.",
-  gmailCompose: "https://mail.google.com/mail/?view=cm&fs=1&to=yuvatejac123@gmail.com",
+  gmailCompose: "https://mail.google.com/mail/?view=cm&fs=1&to=cherukuriyuvateja@gmail.com",
 } as const;
 
 export const SECTIONS = [
