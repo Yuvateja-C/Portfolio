@@ -165,4 +165,4 @@ Update this single file to change portfolio content across all pages.
 
 - **GitHub:** [Yuvateja-C](https://github.com/Yuvateja-C)
 - **LinkedIn:** [C Yuva Teja](https://www.linkedin.com/in/c-yuva-teja-888621325)
-- **Email:** [yuvatejac123@gmail.com](mailto:yuvatejac123@gmail.com)
+- **Email:** [cherukuriyuvateja@gmail.com](mailto:cherukuriyuvateja@gmail.com)
