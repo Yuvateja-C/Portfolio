@@ -64,7 +64,7 @@ export function ConnectSection() {
           <Link to="/resume" className="text-stone">
             Printable resume
           </Link>
-          <a href={resumePdf.url} download="C_Yuva_Teja_Resume.pdf" className="text-stone">
+          <a href={resumePdf.url} download="C Yuva Teja - Generative AI Engineer Resume.pdf" className="text-stone">
             Download resume (PDF)
           </a>
         </p>
